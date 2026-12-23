@@ -284,10 +284,10 @@ elif st.session_state.step == 3:
 
     st.write("")
     # Immagine del pesce rosso ad alta qualità
-   st.image(
-    "pescerosso.jpg",
-    use_container_width=True
-)
+    st.image(
+        "pescerosso.jpg",
+        use_container_width=True
+    )
     st.markdown("""
         <div class="trait-pill">🧠 <b>Gestione dello stress:</b> Resetti tutto ogni 3 secondi, zero rancori.</div>
         <div class="trait-pill">🔄 <b>Problem solving:</b> Giri intorno agli ostacoli con estrema eleganza.</div>
